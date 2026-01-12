@@ -1,4 +1,4 @@
-![OpsMill](https://opsmill.com/wp-content/uploads/2025/09/GitHub-dark-1280x640-1.jpg)
+![OpsMill](https://opsmill.com/wp-content/uploads/2025/05/OpsMill-Logo-2C.svg)
 
 # Reinventing infrastructure data management: The OpsMill story
 

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" role="img" aria-labelledby="title desc">
+  <title id="title">Where Infrahub fits in your automation stack</title>
+  <desc id="desc">Infrahub is the data and intent layer that unifies multiple sources of truth at the bottom of the stack and powers a wide range of automation tools and AI agents at the top.</desc>
+
+  <text x="500" y="22" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#6B7280">SOURCES OF TRUTH</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">
+    <rect x="30"  y="40" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="100" y="76" text-anchor="middle">Legacy CMDBs</text>
+
+    <rect x="190" y="40" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="260" y="76" text-anchor="middle">IPAMs</text>
+
+    <rect x="350" y="40" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="420" y="76" text-anchor="middle">Vendor tools</text>
+
+    <rect x="510" y="40" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="580" y="76" text-anchor="middle">Cloud APIs</text>
+
+    <rect x="670" y="40" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="740" y="76" text-anchor="middle">Discovery</text>
+
+    <rect x="830" y="40" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="900" y="76" text-anchor="middle">YAML &amp; sheets</text>
+  </g>
+
+  <defs>
+    <marker id="arrow-light" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#9CA3AF"/>
+    </marker>
+  </defs>
+
+  <g stroke="#9CA3AF" stroke-width="2" fill="none">
+    <line x1="100" y1="105" x2="100" y2="170" marker-end="url(#arrow-light)"/>
+    <line x1="260" y1="105" x2="260" y2="170" marker-end="url(#arrow-light)"/>
+    <line x1="420" y1="105" x2="420" y2="170" marker-end="url(#arrow-light)"/>
+    <line x1="580" y1="105" x2="580" y2="170" marker-end="url(#arrow-light)"/>
+    <line x1="740" y1="105" x2="740" y2="170" marker-end="url(#arrow-light)"/>
+    <line x1="900" y1="105" x2="900" y2="170" marker-end="url(#arrow-light)"/>
+  </g>
+
+  <text x="500" y="160" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-style="italic" fill="#9CA3AF">unify and sync</text>
+
+  <rect x="30" y="180" width="940" height="110" rx="10" fill="#0B97BB"/>
+  <text x="500" y="210" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#FFFFFF">INFRAHUB</text>
+  <text x="500" y="244" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">The data and intent layer for design-driven automation</text>
+  <text x="500" y="272" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#E0F4F8">Schema-first  ·  Graph-based  ·  Versioned  ·  Validated  ·  Queryable</text>
+
+  <text x="500" y="320" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-style="italic" fill="#9CA3AF">power and orchestrate</text>
+
+  <g stroke="#9CA3AF" stroke-width="2" fill="none">
+    <line x1="100" y1="295" x2="100" y2="360" marker-end="url(#arrow-light)"/>
+    <line x1="260" y1="295" x2="260" y2="360" marker-end="url(#arrow-light)"/>
+    <line x1="420" y1="295" x2="420" y2="360" marker-end="url(#arrow-light)"/>
+    <line x1="580" y1="295" x2="580" y2="360" marker-end="url(#arrow-light)"/>
+    <line x1="740" y1="295" x2="740" y2="360" marker-end="url(#arrow-light)"/>
+    <line x1="900" y1="295" x2="900" y2="360" marker-end="url(#arrow-light)"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#374151">
+    <rect x="30"  y="370" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="100" y="406" text-anchor="middle">Ansible</text>
+
+    <rect x="190" y="370" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="260" y="406" text-anchor="middle">Nornir</text>
+
+    <rect x="350" y="370" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="420" y="406" text-anchor="middle">Terraform</text>
+
+    <rect x="510" y="370" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="580" y="406" text-anchor="middle">AVD</text>
+
+    <rect x="670" y="370" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="740" y="406" text-anchor="middle">Observability</text>
+
+    <rect x="830" y="370" width="140" height="60" rx="6" fill="#F3F4F6" stroke="#D1D5DB"/>
+    <text x="900" y="406" text-anchor="middle">AI agents</text>
+  </g>
+
+  <text x="500" y="458" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#6B7280">AUTOMATION &amp; AI CONSUMERS</text>
+</svg>

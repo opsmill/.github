@@ -79,7 +79,7 @@ OpsMill maintains a set of officially supported open-source projects that extend
 - **Developer tooling** — a Python SDK and `infrahubctl` CLI, a VS Code extension with schema validation and visualization, and a reusable schema library to accelerate modeling.
 - **Production operations** — Helm charts for Kubernetes deployment, plus backup and restore tooling.
 - **Integrations** — an Ansible Collection, a Nornir plugin, and Infrahub Sync for federating data from Netbox, Nautobot, IP Fabric, and other systems.
-- **AI agents and assistants** — an MCP server, Infrahub Skills for coding assistants like Claude and Cursor, and a Speckit preset for spec-driven AI development.
+- **AI agents and assistants** — an MCP server, Infrahub Skills for Claude, Cursor, and other AI coding assistants, and a Speckit preset for spec-driven AI development.
 
 See [github.com/opsmill](https://github.com/opsmill) for the full list of projects.
 
